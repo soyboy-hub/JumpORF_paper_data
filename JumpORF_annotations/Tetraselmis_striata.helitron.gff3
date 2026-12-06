@@ -1,0 +1,6 @@
+VCJN01000544.1	JumpORF	transposable_element	177511	188320	.	+	.	ID=Helitron_1;Name=Helitron_1;Class=II
+VCJN01003241.1	JumpORF	transposable_element	8268	22965	.	+	.	ID=Helitron_2;Name=Helitron_2;Class=II
+VCJN01000544.1	JumpORF	protein_domain	180615	181520	.	+	.	ID=Helitron_1::Rep;Name=Helitron_1::Rep;Class=II;Parent=Helitron_1
+VCJN01003241.1	JumpORF	protein_domain	12247	13152	.	+	.	ID=Helitron_2::Rep;Name=Helitron_2::Rep;Class=II;Parent=Helitron_2
+VCJN01000544.1	JumpORF	protein_domain	182250	183026	.	+	.	ID=Helitron_1::HEL;Name=Helitron_1::HEL;Class=II;Parent=Helitron_1
+VCJN01003241.1	JumpORF	protein_domain	13883	14653	.	+	.	ID=Helitron_2::HEL;Name=Helitron_2::HEL;Class=II;Parent=Helitron_2

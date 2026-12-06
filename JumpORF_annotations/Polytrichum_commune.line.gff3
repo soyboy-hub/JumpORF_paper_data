@@ -1,0 +1,9 @@
+OX485803.1	JumpORF	transposable_element	8018477	8023723	.	-	.	ID=LINE_1;Name=LINE_1;Class=I
+OX485803.1	JumpORF	transposable_element	58779326	58784666	.	-	.	ID=LINE_2;Name=LINE_2;Class=I
+OX485805.1	JumpORF	transposable_element	2930785	2935917	.	-	.	ID=LINE_3;Name=LINE_3;Class=I
+OX485803.1	JumpORF	protein_domain	8020794	8021608	.	-	.	ID=LINE_1::RT;Name=LINE_1::RT;Class=I;Parent=LINE_1
+OX485803.1	JumpORF	protein_domain	58781597	58782412	.	-	.	ID=LINE_2::RT;Name=LINE_2::RT;Class=I;Parent=LINE_2
+OX485805.1	JumpORF	protein_domain	2930815	2931630	.	-	.	ID=LINE_3::RT;Name=LINE_3::RT;Class=I;Parent=LINE_3
+OX485803.1	JumpORF	protein_domain	8022291	8023010	.	-	.	ID=LINE_1::EN;Name=LINE_1::EN;Class=I;Parent=LINE_1
+OX485803.1	JumpORF	protein_domain	58783104	58783823	.	-	.	ID=LINE_2::EN;Name=LINE_2::EN;Class=I;Parent=LINE_2
+OX485805.1	JumpORF	protein_domain	2932312	2933031	.	-	.	ID=LINE_3::EN;Name=LINE_3::EN;Class=I;Parent=LINE_3

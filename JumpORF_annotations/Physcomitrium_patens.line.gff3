@@ -1,0 +1,6 @@
+NC_037275.2	JumpORF	transposable_element	12949451	12961826	.	+	.	ID=LINE_1;Name=LINE_1;Class=I
+NC_037275.2	JumpORF	transposable_element	12930687	12941062	.	-	.	ID=LINE_2;Name=LINE_2;Class=I
+NC_037275.2	JumpORF	protein_domain	12958575	12959226	.	+	.	ID=LINE_1::RT;Name=LINE_1::RT;Class=I;Parent=LINE_1
+NC_037275.2	JumpORF	protein_domain	12933288	12933939	.	-	.	ID=LINE_2::RT;Name=LINE_2::RT;Class=I;Parent=LINE_2
+NC_037275.2	JumpORF	protein_domain	12957064	12957723	.	+	.	ID=LINE_1::EN;Name=LINE_1::EN;Class=I;Parent=LINE_1
+NC_037275.2	JumpORF	protein_domain	12934791	12935450	.	-	.	ID=LINE_2::EN;Name=LINE_2::EN;Class=I;Parent=LINE_2

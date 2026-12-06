@@ -1,0 +1,15 @@
+JBNGIR010002851.1	JumpORF	transposable_element	1	5591	.	+	.	ID=LINE_1;Name=LINE_1;Class=I
+JBNGIR010017955.1	JumpORF	transposable_element	62898	71805	.	-	.	ID=LINE_2;Name=LINE_2;Class=I
+JBNGIR010018078.1	JumpORF	transposable_element	4060	9959	.	+	.	ID=LINE_3;Name=LINE_3;Class=I
+JBNGIR010018977.1	JumpORF	transposable_element	185648	192575	.	+	.	ID=LINE_4;Name=LINE_4;Class=I
+JBNGIR010019006.1	JumpORF	transposable_element	1	5668	.	-	.	ID=LINE_5;Name=LINE_5;Class=I
+JBNGIR010002851.1	JumpORF	protein_domain	1500	2303	.	+	.	ID=LINE_1::RT;Name=LINE_1::RT;Class=I;Parent=LINE_1
+JBNGIR010017955.1	JumpORF	protein_domain	66009	66812	.	-	.	ID=LINE_2::RT;Name=LINE_2::RT;Class=I;Parent=LINE_2
+JBNGIR010018078.1	JumpORF	protein_domain	9168	9959	.	+	.	ID=LINE_3::RT;Name=LINE_3::RT;Class=I;Parent=LINE_3
+JBNGIR010018977.1	JumpORF	protein_domain	188712	189515	.	+	.	ID=LINE_4::RT;Name=LINE_4::RT;Class=I;Parent=LINE_4
+JBNGIR010019006.1	JumpORF	protein_domain	1	795	.	-	.	ID=LINE_5::RT;Name=LINE_5::RT;Class=I;Parent=LINE_5
+JBNGIR010002851.1	JumpORF	protein_domain	240	773	.	+	.	ID=LINE_1::EN;Name=LINE_1::EN;Class=I;Parent=LINE_1
+JBNGIR010017955.1	JumpORF	protein_domain	67539	68246	.	-	.	ID=LINE_2::EN;Name=LINE_2::EN;Class=I;Parent=LINE_2
+JBNGIR010018078.1	JumpORF	protein_domain	7732	8439	.	+	.	ID=LINE_3::EN;Name=LINE_3::EN;Class=I;Parent=LINE_3
+JBNGIR010018977.1	JumpORF	protein_domain	187479	187988	.	+	.	ID=LINE_4::EN;Name=LINE_4::EN;Class=I;Parent=LINE_4
+JBNGIR010019006.1	JumpORF	protein_domain	1521	2228	.	-	.	ID=LINE_5::EN;Name=LINE_5::EN;Class=I;Parent=LINE_5

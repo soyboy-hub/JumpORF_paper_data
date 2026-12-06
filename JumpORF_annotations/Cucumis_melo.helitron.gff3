@@ -1,0 +1,3 @@
+NC_066864.1	JumpORF	transposable_element	15697563	15701757	.	+	.	ID=Helitron_1;Name=Helitron_1;Class=II
+NC_066864.1	JumpORF	protein_domain	15698656	15699602	.	+	.	ID=Helitron_1::Rep;Name=Helitron_1::Rep;Class=II;Parent=Helitron_1
+NC_066864.1	JumpORF	protein_domain	15700273	15701555	.	+	.	ID=Helitron_1::HEL;Name=Helitron_1::HEL;Class=II;Parent=Helitron_1

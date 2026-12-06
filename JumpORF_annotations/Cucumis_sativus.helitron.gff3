@@ -1,0 +1,12 @@
+NC_026657.2	JumpORF	transposable_element	18789907	18794343	.	+	.	ID=Helitron_1;Name=Helitron_1;Class=II
+NC_026657.2	JumpORF	transposable_element	38461456	38464938	.	-	.	ID=Helitron_2;Name=Helitron_2;Class=II
+NC_026658.2	JumpORF	transposable_element	22399524	22404953	.	+	.	ID=Helitron_3;Name=Helitron_3;Class=II
+NC_026661.2	JumpORF	transposable_element	13481510	13486947	.	-	.	ID=Helitron_4;Name=Helitron_4;Class=II
+NC_026657.2	JumpORF	protein_domain	18790762	18791763	.	+	.	ID=Helitron_1::Rep;Name=Helitron_1::Rep;Class=II;Parent=Helitron_1
+NC_026657.2	JumpORF	protein_domain	38464007	38464541	.	-	.	ID=Helitron_2::Rep;Name=Helitron_2::Rep;Class=II;Parent=Helitron_2
+NC_026658.2	JumpORF	protein_domain	22401478	22402429	.	+	.	ID=Helitron_3::Rep;Name=Helitron_3::Rep;Class=II;Parent=Helitron_3
+NC_026661.2	JumpORF	protein_domain	13484003	13484840	.	-	.	ID=Helitron_4::Rep;Name=Helitron_4::Rep;Class=II;Parent=Helitron_4
+NC_026657.2	JumpORF	protein_domain	18792651	18793532	.	+	.	ID=Helitron_1::HEL;Name=Helitron_1::HEL;Class=II;Parent=Helitron_1
+NC_026657.2	JumpORF	protein_domain	38461876	38463282	.	-	.	ID=Helitron_2::HEL;Name=Helitron_2::HEL;Class=II;Parent=Helitron_2
+NC_026658.2	JumpORF	protein_domain	22403174	22404583	.	+	.	ID=Helitron_3::HEL;Name=Helitron_3::HEL;Class=II;Parent=Helitron_3
+NC_026661.2	JumpORF	protein_domain	13482087	13483131	.	-	.	ID=Helitron_4::HEL;Name=Helitron_4::HEL;Class=II;Parent=Helitron_4

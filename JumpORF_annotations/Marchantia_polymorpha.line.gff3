@@ -1,0 +1,16 @@
+AP031356.1	JumpORF	transposable_element	18703959	18708531	.	+	.	ID=LINE_1;Name=LINE_1;Class=I
+AP031356.1	JumpORF	transposable_element	28222572	28243360	.	+	.	ID=LINE_2;Name=LINE_2;Class=I
+AP031359.1	JumpORF	transposable_element	2585027	2600567	.	+	.	ID=LINE_3;Name=LINE_3;Class=I
+AP031359.1	JumpORF	transposable_element	2951110	2966650	.	+	.	ID=LINE_4;Name=LINE_4;Class=I
+AP031359.1	JumpORF	transposable_element	3309020	3324560	.	+	.	ID=LINE_5;Name=LINE_5;Class=I
+AP031356.1	JumpORF	protein_domain	18705414	18706226	.	+	.	ID=LINE_1::RT;Name=LINE_1::RT;Class=I;Parent=LINE_1
+AP031356.1	JumpORF	protein_domain	28232548	28233360	.	+	.	ID=LINE_2::RT;Name=LINE_2::RT;Class=I;Parent=LINE_2
+AP031359.1	JumpORF	protein_domain	2595026	2595829	.	+	.	ID=LINE_3::RT;Name=LINE_3::RT;Class=I;Parent=LINE_3
+AP031359.1	JumpORF	protein_domain	2961109	2961912	.	+	.	ID=LINE_4::RT;Name=LINE_4::RT;Class=I;Parent=LINE_4
+AP031359.1	JumpORF	protein_domain	3319019	3319822	.	+	.	ID=LINE_5::RT;Name=LINE_5::RT;Class=I;Parent=LINE_5
+AP031356.1	JumpORF	protein_domain	18703995	18704534	.	+	.	ID=LINE_1::EN;Name=LINE_1::EN;Class=I;Parent=LINE_1
+AP031356.1	JumpORF	protein_domain	28231129	28231821	.	+	.	ID=LINE_2::EN;Name=LINE_2::EN;Class=I;Parent=LINE_2
+AP031356.1	JumpORF	protein_domain	28242141	28242833	.	+	.	ID=LINE_2::EN;Name=LINE_2::EN;Class=I;Parent=LINE_2
+AP031359.1	JumpORF	protein_domain	2593688	2594293	.	+	.	ID=LINE_3::EN;Name=LINE_3::EN;Class=I;Parent=LINE_3
+AP031359.1	JumpORF	protein_domain	2959771	2960376	.	+	.	ID=LINE_4::EN;Name=LINE_4::EN;Class=I;Parent=LINE_4
+AP031359.1	JumpORF	protein_domain	3317681	3318286	.	+	.	ID=LINE_5::EN;Name=LINE_5::EN;Class=I;Parent=LINE_5
